@@ -144,5 +144,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Riffy](https://github.com/riffy-team/riffy)
 - [Lavalink](https://github.com/freyacodes/Lavalink)
 - [Spotify API](https://developer.spotify.com/)
-# Music-smos-gang-26-04-2026
-# Music-smos-gang-26-04-2026
